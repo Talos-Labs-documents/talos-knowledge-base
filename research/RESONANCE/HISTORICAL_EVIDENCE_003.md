@@ -1,0 +1,12 @@
+# RESONANCE historical evidence checkpoint
+2026-12-29. Source discovery, not full corpus or historical statistical inference.
+- Franklin autobiography: https://teachingamericanhistory.org/document/george-whitefield-preaches-in-philadelphia/ — elevated courthouse steps, quiet audience, street noise, church access restrictions.
+- Whitefield journal April 29 1739 as reproduced in later biography: https://www.cyberlibrary.org/en/books/george-whitefield-a-biography-with-special-reference-to-his-lab-d7b6d946/chapters/21/ — explicitly credits wind for carrying voice at Kennington Common. Same biography describes Blackheath elevation and Moorfields wall after platform broke. Verify original journal edition before final qualification.
+- Oxford dissertation https://ora.ox.ac.uk/objects/uuid%3A5b0dbab5-7533-4e03-acc5-d617958e5aab/files/dst74cr381#page=77 — describes wind-oriented positioning; trace footnote 123.
+- https://banneroftruth.org/uk/resources/articles/2015/life-george-whitefield/ — Hanham Mount and Blackheath.
+- https://www.loc.gov/exhibits/religion/rel02 — portable pulpit, church exclusion, theatrical presentation.
+- https://www.gutenberg.org/files/44280/44280-h/44280-h.htm — journal excerpts include Hackney Marsh race audience, repeated Blackheath visits, Delamotte yard and churches. Strong competing logistical/religious explanations.
+## Prior art
+Boren and Roginska 2012 https://doi.org/10.1121/1.4755699 historical Philadelphia CAD and STI simulation; 2013 abstract https://acousticalsociety.org/wp-content/uploads/2018/03/Monday-1-1.pdf estimates 90 dBA at 1m. Boren 2016 Whitefield's Voice pp167–189 https://oup.silverchair-cdn.com/book-minimal/7165/chapter-minimal/151759352 estimates 20k–50k under differing conditions. Abstract-level review only; no independent replication. Do not claim novelty of acoustic reconstruction. Earlier 90 dB unweighted model not directly equivalent to dBA.
+## Disposition
+Environmental awareness supported; deliberate wind positioning secondary evidence; venue-level acoustic preference and geology untested. Historical alternatives, education records, site materials, full primary corpus, matched controls and independent scoring remain unavailable. No historical p-value. Synthetic calibration separate. Next acquire full Boren chapter, original journals, maps and alternative venue inventory; freeze scoring before historical test. No local tower operations. Remote documentation only.
